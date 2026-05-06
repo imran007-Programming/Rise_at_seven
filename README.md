@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rise at Seven
 
-## Getting Started
+A modern content marketing agency website built with Next.js and GSAP animations.
 
-First, run the development server:
+## 🚀 Live Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+**[Visit Rise at Seven](https://rise-at-seven-olive.vercel.app/)**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## GSAP Animations
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Hero Section
+- **Title Animation**: Text lines fade in and slide up with staggered timing
+- **Badge Animation**: "#1 Most recommended" badge fades in and slides up
+- **Awards Row**: Award images fade in and slide up together
+- **Center Image**: Image grows from 0 width to full width with opacity fade
+- **Bottom Text**: Text sections fade in and slide up at different times
+- **SVG Morph**: Bottom overlay SVG path morphs from flat line to curved wave
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Featured Work Section
+- **Cursor Scale**: Cursor grows into a large circle on hover with bouncy back.out easing (0.8s duration)
+- **Ripple Effect**: Circular ripple expands from cursor position (1.2s duration)
+- **Title Slide**: Project titles slide in from left with opacity fade
+- **Smooth Scroll**: Carousel scrolls smoothly with velocity-based speed boost (1x to 5x)
+- **Image Animation**: Images move and scale based on scroll position
 
-## Learn More
+### What's New Section
+- **Post Card Ripple**: Ripple effect expands on card hover
+- **Cursor Animation**: Custom cursor scales up with bouncy animation
+- **Mobile Carousel**: Auto-rotating carousel with progress indicators
+- **Touch Support**: Swipe gestures for mobile navigation
 
-To learn more about Next.js, take a look at the following resources:
+### Scroll Marquee (Our Services)
+- **Continuous Scroll**: Text scrolls from right to left continuously
+- **Velocity Boost**: Scroll speed increases based on page scroll velocity
+- **Pill Cursor**: Rounded pill-shaped cursor appears on hover (180px × 50px)
+- **Ripple Expansion**: Ripple effect expands on hover (1.2s duration)
+- **Cursor Scale**: Cursor scales up with bouncy animation (0.8s duration)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Navbar
+- **Scroll Hide**: Navbar slides up when scrolling down
+- **Scroll Show**: Navbar slides down when scrolling up
+- **Item Hover**: Navbar items scale and change color on hover
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Animation Libraries
 
-## Deploy on Vercel
+- **GSAP** - Professional animation library for smooth, performant animations
+- **ScrollTrigger** - GSAP plugin for scroll-based animations
+- **React Hooks** - State management for animation logic
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Key Animation Patterns
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Bouncy Scale**: `ease: "back.out(1.7)"` for elastic feel
+- **Smooth Follow**: 0.3s duration for cursor tracking
+- **Staggered Animations**: Sequential animations with delays
+- **Ripple Effects**: Expanding circular waves from cursor position
+- **Velocity Boost**: Dynamic speed based on scroll velocity
